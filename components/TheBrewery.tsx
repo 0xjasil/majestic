@@ -3,7 +3,7 @@ export default function TheBrewery() {
     <>
       <section
         id="the-brewery"
-        className="my-120 first:mt-0 last:mb-0 md:my-200 relative"
+        className="band-locations relative"
         aria-labelledby="the-brewery-title"
         data-section=""
       >
@@ -61,7 +61,7 @@ export default function TheBrewery() {
               />
             </figure>
             <div
-              className="transition-none bg-gold relative z-1 flex items-center justify-center proportional-210/235 w-275 md:proportional-210/230 md:left-310 md:-mb-145 md:-top-145 md:w-230"
+              className="brand-badge transition-none relative z-1 flex items-center justify-center proportional-210/235 w-275 md:proportional-210/230 md:left-310 md:-mb-145 md:-top-145 md:w-230"
               data-reveal-part="logo"
             >
               <img
@@ -107,7 +107,7 @@ export default function TheBrewery() {
               <div className="md:inline-block">
                 <a
                   href="tel:09946715715"
-                  className="button inline-block relative overflow-hidden whitespace-nowrap border-solid font-tertiary text-16 tracking-1.45 pt-8 px-20 pb-7 md:text-22 md:tracking-2 md:pt-10 md:px-30 md:pb-9 border-gold text-gold hover:text-black hover-active:border-tan hover-active:text-black"
+                  className="button btn-gold inline-block relative overflow-hidden whitespace-nowrap font-tertiary text-16 tracking-1.45 pt-8 px-20 pb-7 md:text-22 md:tracking-2 md:pt-10 md:px-30 md:pb-9"
                 >
                   <span className="relative z-1">Call 099467 15715</span>{" "}
                 </a>

@@ -6,7 +6,6 @@ export default function Header() {
         data-header=""
         data-astro-transition-persist="header"
         style={{
-          transition: "none",
           opacity: "1",
           translate: "none",
           rotate: "none",
@@ -18,14 +17,14 @@ export default function Header() {
           <div className="flex items-center">
             <h1 data-logo-wrapper="true">
               <a
-                href="/"
+                href="#hero"
                 className="block relative text-0 text-tan w-75 hover:text-gold hover-active:text-tan md:w-160"
                 data-header-logo=""
               >
                 <img
                   src="/Majestic Crown Gold Emblem.png"
                   alt="Majestic Restaurant"
-                  style={{ width: "60px", height: "auto" }}
+                  className="header-logo-img"
                 />
                 <span className="visually-hidden">Majestic Restaurant</span>
               </a>
@@ -38,7 +37,7 @@ export default function Header() {
               <ul className="leading-none m-0">
                 <li className="md:inline-block md:my-0 md:mr-0 md:ml-45 md:first:ml-0">
                   <a
-                    href="/"
+                    href="#hero"
                     className="inline-block font-primary uppercase text-white md:text-22 md:py-25 md:current:text-gold md:hover:text-gold md:hover-active:text-tan"
                     aria-current="page"
                   >
@@ -47,7 +46,7 @@ export default function Header() {
                 </li>{" "}
                 <li className="md:inline-block md:my-0 md:mr-0 md:ml-45 md:first:ml-0">
                   <a
-                    href="/#menu"
+                    href="#menu"
                     className="inline-block font-primary uppercase text-white md:text-22 md:py-25 md:current:text-gold md:hover:text-gold md:hover-active:text-tan"
                   >
                     Menu
@@ -55,7 +54,7 @@ export default function Header() {
                 </li>{" "}
                 <li className="md:inline-block md:my-0 md:mr-0 md:ml-45 md:first:ml-0">
                   <a
-                    href="/#about"
+                    href="#about"
                     className="inline-block font-primary uppercase text-white md:text-22 md:py-25 md:current:text-gold md:hover:text-gold md:hover-active:text-tan"
                   >
                     About
@@ -63,7 +62,7 @@ export default function Header() {
                 </li>{" "}
                 <li className="md:inline-block md:my-0 md:mr-0 md:ml-45 md:first:ml-0">
                   <a
-                    href="/#the-brewery"
+                    href="#the-brewery"
                     className="inline-block font-primary uppercase text-white md:text-22 md:py-25 md:current:text-gold md:hover:text-gold md:hover-active:text-tan"
                   >
                     Locations
@@ -71,7 +70,7 @@ export default function Header() {
                 </li>{" "}
                 <li className="md:inline-block md:my-0 md:mr-0 md:ml-45 md:first:ml-0">
                   <a
-                    href="/#faq"
+                    href="#faq"
                     className="inline-block font-primary uppercase text-white md:text-22 md:py-25 md:current:text-gold md:hover:text-gold md:hover-active:text-tan"
                   >
                     FAQ
@@ -79,7 +78,7 @@ export default function Header() {
                 </li>{" "}
                 <li className="md:inline-block md:my-0 md:mr-0 md:ml-45 md:first:ml-0">
                   <a
-                    href="/#contact"
+                    href="#contact"
                     className="inline-block font-primary uppercase text-white md:text-22 md:py-25 md:current:text-gold md:hover:text-gold md:hover-active:text-tan"
                   >
                     Contact
@@ -225,7 +224,7 @@ export default function Header() {
             </div>
             <a
               href="tel:099467-15715"
-              className="button inline-block relative overflow-hidden whitespace-nowrap border-solid font-tertiary text-16 tracking-1.45 pt-8 px-20 pb-7 md:text-22 md:tracking-2 md:pt-10 md:px-30 md:pb-9 border-gold text-gold hover:text-black hover-active:border-tan hover-active:text-black"
+              className="button btn-gold inline-block relative overflow-hidden whitespace-nowrap font-tertiary text-16 tracking-1.45 pt-8 px-20 pb-7 md:text-22 md:tracking-2 md:pt-10 md:px-30 md:pb-9"
               data-header-cta="true"
             >
               <span className="relative z-1">099467 15715</span>{" "}
@@ -285,7 +284,7 @@ export default function Header() {
             <div className="mt-20 group-data-compact/header:mt-10">
               <a
                 href="tel:099467-15715"
-                className="button inline-block relative overflow-hidden whitespace-nowrap border-solid font-tertiary text-16 tracking-1.45 pt-8 px-20 pb-7 md:text-22 md:tracking-2 md:pt-10 md:px-30 md:pb-9 border-black text-black hover:text-gold hover-active:border-grey-dark-3 hover-active:text-gold"
+                className="button btn-gold inline-block relative overflow-hidden whitespace-nowrap font-tertiary text-16 tracking-1.45 pt-8 px-20 pb-7 md:text-22 md:tracking-2 md:pt-10 md:px-30 md:pb-9"
                 data-variant="black"
                 data-mobile-menu-cta="true"
               >
@@ -298,8 +297,8 @@ export default function Header() {
                   <ul className="leading-none m-0">
                     <li className="block mt-10 mb-0 first:mt-0">
                       <a
-                        href="/"
-                        className="inline-block font-primary uppercase text-white nav-star text-40 current:text-black hover:text-black hover-active:text-tan"
+                        href="#hero"
+                        className="inline-block font-primary uppercase text-white nav-star text-40 current:text-gold hover:text-gold hover-active:text-tan"
                         aria-current="page"
                       >
                         Home
@@ -307,40 +306,40 @@ export default function Header() {
                     </li>{" "}
                     <li className="block mt-10 mb-0 first:mt-0">
                       <a
-                        href="/#menu"
-                        className="inline-block font-primary uppercase text-white nav-star text-40 current:text-black hover:text-black hover-active:text-tan"
+                        href="#menu"
+                        className="inline-block font-primary uppercase text-white nav-star text-40 current:text-gold hover:text-gold hover-active:text-tan"
                       >
                         Menu
                       </a>
                     </li>{" "}
                     <li className="block mt-10 mb-0 first:mt-0">
                       <a
-                        href="/#about"
-                        className="inline-block font-primary uppercase text-white nav-star text-40 current:text-black hover:text-black hover-active:text-tan"
+                        href="#about"
+                        className="inline-block font-primary uppercase text-white nav-star text-40 current:text-gold hover:text-gold hover-active:text-tan"
                       >
                         About
                       </a>
                     </li>{" "}
                     <li className="block mt-10 mb-0 first:mt-0">
                       <a
-                        href="/#the-brewery"
-                        className="inline-block font-primary uppercase text-white nav-star text-40 current:text-black hover:text-black hover-active:text-tan"
+                        href="#the-brewery"
+                        className="inline-block font-primary uppercase text-white nav-star text-40 current:text-gold hover:text-gold hover-active:text-tan"
                       >
                         Locations
                       </a>
                     </li>{" "}
                     <li className="block mt-10 mb-0 first:mt-0">
                       <a
-                        href="/#faq"
-                        className="inline-block font-primary uppercase text-white nav-star text-40 current:text-black hover:text-black hover-active:text-tan"
+                        href="#faq"
+                        className="inline-block font-primary uppercase text-white nav-star text-40 current:text-gold hover:text-gold hover-active:text-tan"
                       >
                         FAQ
                       </a>
                     </li>{" "}
                     <li className="block mt-10 mb-0 first:mt-0">
                       <a
-                        href="/#contact"
-                        className="inline-block font-primary uppercase text-white nav-star text-40 current:text-black hover:text-black hover-active:text-tan"
+                        href="#contact"
+                        className="inline-block font-primary uppercase text-white nav-star text-40 current:text-gold hover:text-gold hover-active:text-tan"
                       >
                         Contact
                       </a>
@@ -354,7 +353,7 @@ export default function Header() {
                     <li className="inline-block mx-10 my-0">
                       <a
                         href="https://www.instagram.com/artsdistrictkitchen/"
-                        className="text-0 tap-area relative inline-block w-30 text-black hover:text-white hover-active:text-tan"
+                        className="text-0 tap-area relative inline-block w-30 text-tan hover:text-white hover-active:text-gold"
                         target="_blank"
                         rel="noopener"
                         aria-label="Follow On Instagram (opens in a new tab)"
@@ -379,7 +378,7 @@ export default function Header() {
                     <li className="inline-block mx-10 my-0">
                       <a
                         href="https://www.facebook.com/ArtsDistrictKitchen/"
-                        className="text-0 tap-area relative inline-block w-30 text-black hover:text-white hover-active:text-tan"
+                        className="text-0 tap-area relative inline-block w-30 text-tan hover:text-white hover-active:text-gold"
                         target="_blank"
                         rel="noopener"
                         aria-label="Like On Facebook (opens in a new tab)"
@@ -402,7 +401,7 @@ export default function Header() {
                     <li className="inline-block mx-10 my-0">
                       <a
                         href="https://www.yelp.com/biz/arts-district-kitchen-las-vegas-2"
-                        className="text-0 tap-area relative inline-block w-30 text-black hover:text-white hover-active:text-tan"
+                        className="text-0 tap-area relative inline-block w-30 text-tan hover:text-white hover-active:text-gold"
                         target="_blank"
                         rel="noopener"
                         aria-label="Review On Yelp (opens in a new tab)"
@@ -444,7 +443,7 @@ export default function Header() {
                     <li className="inline-block mx-10 my-0">
                       <a
                         href="https://maps.google.com/?cid=3895225896714966161"
-                        className="text-0 tap-area relative inline-block w-30 text-black hover:text-white hover-active:text-tan"
+                        className="text-0 tap-area relative inline-block w-30 text-tan hover:text-white hover-active:text-gold"
                         target="_blank"
                         rel="noopener"
                         aria-label="Review On Google Business (opens in a new tab)"
@@ -470,11 +469,11 @@ export default function Header() {
             </div>
           </div>
           <div
-            className="mobile-menu-panel bg-gold absolute top-0 bottom-0 h-full w-1/2 z-below left-0"
+            className="mobile-menu-panel bg-grey-dark-15 absolute top-0 bottom-0 h-full w-1/2 z-below left-0"
             data-panel="1"
           ></div>
           <div
-            className="mobile-menu-panel bg-gold absolute top-0 bottom-0 h-full w-1/2 z-below right-0"
+            className="mobile-menu-panel bg-grey-dark-15 absolute top-0 bottom-0 h-full w-1/2 z-below right-0"
             data-panel="2"
           ></div>
         </div>

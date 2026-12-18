@@ -1,2 +1,443 @@
+/* =========================================================
+   Majestic Restaurant — Royal Black, Deep Brown & Gold
+   Brand color system
+   60% deep brown / black · 25% ivory · 10% royal gold · 5% supporting
+   ========================================================= */
+
+:root {
+  /* Core palette */
+  --maj-royal-black: #000000;
+  --maj-deep-brown: #140600;
+  --maj-gold: #f9b907;
+  --maj-antique-gold: #e99f02;
+  --maj-champagne-gold: #ffd43b;
+  --maj-ivory: #f5f1e8;
+  --maj-warm-beige: #c8bfaf;
+  --maj-muted-grey: #77716a;
+
+  /* Shade family derived from the primary deep brown */
+  --maj-brown-deepest: #0a0300;
+  --maj-brown-surface: #1c0b02;
+  --maj-brown-raised: #211005;
+  --maj-brown-line: #3b2412;
+
+  /* The single metallic gold gradient (buttons, borders, highlights) */
+  --maj-gold-gradient: linear-gradient(
+    115deg,
+    #b87500 0%,
+    #f9b907 28%,
+    #fff0a0 50%,
+    #ffd43b 72%,
+    #b87500 100%
+  );
+  --maj-gold-gradient-line: linear-gradient(
+    90deg,
+    #b87500 0%,
+    #f9b907 30%,
+    #fff0a0 50%,
+    #ffd43b 70%,
+    #b87500 100%
+  );
+
+  /* Ink colors for ivory surfaces */
+  --maj-ink: #140600;
+  --maj-ink-soft: rgba(20, 6, 0, 0.84);
+  --maj-bronze-ink: #8a5600;
+  --maj-bronze-hover: #b87500;
+}
+
+/* Map the captured site tokens to the Majestic palette so every
+   utility class (bg-gold, text-tan, bg-grey-dark-15, ...) follows it. */
+:root,
+:host {
+  --color-gold: var(--maj-gold) !important;
+  --color-tan: var(--maj-warm-beige) !important;
+  --color-white: #ffffff !important;
+  --color-black: var(--maj-royal-black) !important;
+  --color-grey-dark-08: var(--maj-brown-deepest) !important;
+  --color-grey-dark-15: var(--maj-deep-brown) !important;
+  --color-grey-dark-19: var(--maj-brown-surface) !important;
+  --color-grey-dark-2: var(--maj-brown-raised) !important;
+  --color-grey-dark-3: var(--maj-brown-line) !important;
+  --color-grey-dark-5: var(--maj-muted-grey) !important;
+  --color-grey-dark-8: var(--maj-muted-grey) !important;
+  --color-grey-light-a: var(--maj-warm-beige) !important;
+  --color-grey-light-c: var(--maj-ivory) !important;
+  --color-maroon: #b87500 !important; /* embers become soft gold dust */
+}
+
 /* Force captured content to be visible (override JS reveal animations) */
-* { opacity: 1 !important; transform: none !important; }
+* {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+html {
+  background-color: var(--maj-royal-black) !important;
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+/* Header nav lands with the section top just below the compact header */
+section[id] {
+  scroll-margin-top: 76px;
+}
+
+@media (max-width: 767px) {
+  section[id] {
+    scroll-margin-top: 58px;
+  }
+}
+
+#hero {
+  scroll-margin-top: 0;
+}
+
+body {
+  background-color: var(--maj-deep-brown) !important;
+  color: var(--maj-ivory);
+}
+
+::selection {
+  background-color: var(--maj-gold);
+  color: var(--maj-deep-brown);
+}
+
+:focus-visible {
+  outline-color: var(--maj-gold);
+}
+
+/* Center the hero tagline on small screens (the global transform reset
+   removes its original centering transform) */
+@media (max-width: 767px) {
+  .hero-tagline {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+  }
+}
+
+/* ---------- Header ---------- */
+
+/* Clear over the hero at the top; deep brown fades in after 50px of scroll */
+.header {
+  background-color: transparent;
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.header[data-compact] {
+  background-color: var(--maj-deep-brown) !important;
+  box-shadow: 0 1px 0 rgba(249, 185, 7, 0.22);
+}
+
+/* Logo is larger at the top and shrinks with the compact header */
+.header-logo-img {
+  width: 64px;
+  height: auto;
+  transition: width 0.3s ease;
+}
+
+.header[data-compact] .header-logo-img {
+  width: 44px;
+}
+
+@media (min-width: 768px) {
+  .header-logo-img {
+    width: 112px;
+  }
+
+  .header[data-compact] .header-logo-img {
+    width: 58px;
+  }
+}
+
+.mobile-menu-panel {
+  background-color: var(--maj-deep-brown) !important;
+}
+
+.mobile-menu-panel[data-panel="1"] {
+  border-right: 1px solid rgba(249, 185, 7, 0.25);
+}
+
+.mobile-menu-panel[data-panel="2"] {
+  border-left: 1px solid rgba(249, 185, 7, 0.25);
+}
+
+/* ---------- Premium gold buttons ---------- */
+
+.btn-gold {
+  background-color: var(--maj-gold) !important;
+  background-image: var(--maj-gold-gradient) !important;
+  border: 1px solid #b87500 !important;
+  color: var(--maj-deep-brown) !important;
+  box-shadow:
+    0 6px 20px rgba(249, 185, 7, 0.16),
+    inset 0 1px 0 rgba(255, 240, 160, 0.55);
+  transition:
+    filter 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.btn-gold:hover,
+.btn-gold:focus-visible {
+  color: var(--maj-deep-brown) !important;
+  filter: brightness(1.07) saturate(1.05);
+  box-shadow:
+    0 8px 28px rgba(249, 185, 7, 0.3),
+    inset 0 1px 0 rgba(255, 240, 160, 0.7);
+}
+
+.btn-gold:active {
+  filter: brightness(0.93);
+}
+
+/* Outline buttons fill with the gold gradient on hover */
+.button:not(.btn-gold):not(.underline-link):hover {
+  background-color: var(--maj-gold) !important;
+  background-image: var(--maj-gold-gradient) !important;
+  border-color: #b87500 !important;
+  color: var(--maj-deep-brown) !important;
+}
+
+.button:not(.btn-gold):not(.underline-link):active {
+  filter: brightness(0.93);
+}
+
+/* Text link with a metallic gold underline */
+.underline-link {
+  position: relative;
+}
+
+.underline-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-image: var(--maj-gold-gradient-line);
+  transition: opacity 0.4s ease;
+}
+
+.underline-link:hover::after {
+  opacity: 0.65;
+}
+
+/* ---------- Decorative gold rules beside section headings ---------- */
+
+@media (min-width: 56.25em) {
+  .about-title::before,
+  .brewery-title::before,
+  .contact-title::before,
+  .faq-title::before,
+  .feed-title::before {
+    content: "";
+    position: absolute;
+    display: block;
+    left: calc(var(--spacing-140) * -1);
+    top: var(--spacing-27);
+    width: var(--spacing-120);
+    height: var(--spacing-6);
+    background-image: var(--maj-gold-gradient-line);
+    border-radius: 999px;
+    pointer-events: none;
+  }
+
+  .about-title::before {
+    left: calc(var(--spacing-260) * -1);
+    width: var(--spacing-240);
+  }
+}
+
+/* ---------- Locations + FAQ bands ---------- */
+
+.band-locations,
+.band-faq {
+  position: relative;
+  overflow: hidden;
+  background-color: transparent;
+  color: var(--maj-ivory);
+}
+
+.band-locations {
+  padding: 7rem 0 3rem;
+}
+
+.band-faq {
+  padding: 3rem 0 6rem;
+  margin-bottom: 0;
+}
+
+.band-locations::before,
+.band-faq::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-image: var(--maj-gold-gradient-line);
+  pointer-events: none;
+}
+
+.band-locations::before {
+  top: 0;
+}
+
+.band-faq::after {
+  bottom: 0;
+}
+
+@media (min-width: 56.25em) {
+  .band-locations {
+    padding: 9rem 0 4rem;
+  }
+
+  .band-faq {
+    padding: 4rem 0 9rem;
+  }
+}
+
+.band-locations .rich-text,
+.band-faq .rich-text {
+  color: var(--maj-ivory);
+}
+
+.band-locations .rich-text a,
+.band-faq .rich-text a {
+  color: var(--maj-gold);
+  text-decoration: underline;
+  text-decoration-color: rgba(249, 185, 7, 0.5);
+  text-underline-offset: 0.18em;
+}
+
+.band-locations .rich-text a:hover,
+.band-faq .rich-text a:hover {
+  color: var(--maj-champagne-gold);
+  text-decoration-color: var(--maj-champagne-gold);
+}
+
+/* FAQ on deep brown */
+.band-faq [data-faq-item] > .bg-grey-dark-3 {
+  background-color: var(--maj-brown-line) !important;
+}
+
+.band-faq [data-faq-item] .rich-text {
+  color: var(--maj-ivory) !important;
+}
+
+.band-faq .underline-link {
+  color: var(--maj-gold);
+}
+
+/* Majestic emblem badge: deep brown plaque with a gold gradient frame */
+.brand-badge {
+  background-color: var(--maj-deep-brown) !important;
+  background-image: radial-gradient(
+    circle at 50% 35%,
+    #261005 0%,
+    #140600 62%,
+    #080200 100%
+  );
+  border: 3px solid transparent !important;
+  border-image: var(--maj-gold-gradient) 1;
+  box-shadow:
+    0 20px 45px rgba(20, 6, 0, 0.28),
+    inset 0 0 0 1px rgba(255, 212, 59, 0.12);
+}
+
+.brand-badge::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(249, 185, 7, 0.45);
+  pointer-events: none;
+}
+
+/* ---------- About card ---------- */
+
+.about-card {
+  border-top: 2px solid transparent;
+  border-image: var(--maj-gold-gradient-line) 1;
+}
+
+/* ---------- Menu ---------- */
+
+/* Decorative square behind the menu photos: deep brown with a gold edge,
+   not a large bright yellow block */
+.menu-shape {
+  background-color: var(--maj-brown-surface) !important;
+  background-image: linear-gradient(
+    135deg,
+    rgba(249, 185, 7, 0.2) 0%,
+    rgba(233, 159, 2, 0.06) 60%,
+    rgba(20, 6, 0, 0) 100%
+  );
+  border: 1px solid rgba(249, 185, 7, 0.35);
+}
+
+.menu-tab[aria-selected="true"] {
+  color: var(--maj-gold) !important;
+}
+
+.menu-tab[aria-selected="false"]:hover {
+  color: var(--maj-ivory) !important;
+}
+
+.menu-caption {
+  color: var(--maj-warm-beige) !important;
+}
+
+/* ---------- Feed tiles ---------- */
+
+.bg-gold-65 {
+  background-color: rgba(20, 6, 0, 0.72) !important;
+}
+
+.feed-tile-overlay {
+  opacity: 0 !important;
+  color: var(--maj-gold);
+  transition: opacity 0.4s ease;
+}
+
+.feed-tile:hover .feed-tile-overlay,
+.feed-tile:focus-visible .feed-tile-overlay {
+  opacity: 1 !important;
+}
+
+.feed-tile-overlay svg {
+  color: var(--maj-gold);
+}
+
+/* ---------- Contact form fields ---------- */
+
+input,
+textarea {
+  border-bottom-color: rgba(200, 191, 175, 0.45) !important;
+  color: var(--maj-ivory) !important;
+  caret-color: var(--maj-gold);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--maj-warm-beige);
+  opacity: 0.75;
+}
+
+input:focus,
+textarea:focus {
+  border-bottom-color: var(--maj-gold) !important;
+}
+
+/* ---------- Footer ---------- */
+
+footer[data-footer]::before {
+  content: "";
+  display: block;
+  width: calc(100% - 4rem);
+  max-width: 69rem;
+  height: 2px;
+  margin: 0 auto 4rem;
+  background-image: var(--maj-gold-gradient-line);
+  opacity: 0.7;
+}

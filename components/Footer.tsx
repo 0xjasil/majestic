@@ -22,14 +22,14 @@ export default function Footer() {
             </span>
           </a>{" "}
           <span
-            className="block text-grey-dark-5 text-14 w-4/5 mt-50 mx-auto"
+            className="block text-tan text-14 w-4/5 mt-50 mx-auto"
             data-footer-text=""
             data-year=""
           >
             © 2026 Majestic Restaurant. All Rights Reserved.
           </span>{" "}
           <span
-            className="block text-grey-dark-5 text-14 mt-20"
+            className="block text-tan text-14 mt-20"
             data-footer-text=""
           >
             Site Design &amp; Development

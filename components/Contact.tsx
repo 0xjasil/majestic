@@ -222,7 +222,7 @@ export default function Contact() {
                         <input
                           type="submit"
                           value="Send Message"
-                          className="button inline-block relative overflow-hidden whitespace-nowrap border-solid font-tertiary text-16 tracking-1.45 pt-8 px-20 pb-7 md:text-22 md:tracking-2 md:pt-10 md:px-30 md:pb-9 cursor-pointer border-gold text-gold hover:bg-gold hover:text-black hover-active:bg-tan hover-active:border-tan hover-active:text-black mt-30 md:mt-40"
+                          className="button btn-gold inline-block relative overflow-hidden whitespace-nowrap font-tertiary text-16 tracking-1.45 pt-8 px-20 pb-7 md:text-22 md:tracking-2 md:pt-10 md:px-30 md:pb-9 cursor-pointer mt-30 md:mt-40"
                           data-variant="input"
                         />
                       </p>
@@ -253,11 +253,11 @@ export default function Contact() {
           <span className="bg-maroon rounded-circle md:block md:absolute ember-turn md:bottom-0 md:blur-16 md:h-15 md:right-40 md:w-38"></span>
         </div>
         <template data-map-popup="">
-          <div className="bg-white text-center">
-            <h3 className="uppercase text-grey-dark-2 leading-0.8">
+          <div className="bg-grey-dark-2 text-center">
+            <h3 className="uppercase text-gold leading-0.8">
               Majestic Restaurant
             </h3>
-            <div className="rich-text text-black mt-10 text-11 md:text-12 *:leading-1.3">
+            <div className="rich-text text-ivory mt-10 text-11 md:text-12 *:leading-1.3">
               <p>
                 Vettichira, Kurumbathur
                 <br />
@@ -268,7 +268,7 @@ export default function Contact() {
                   href="https://maps.google.com/?cid=2860167515254557272"
                   target="_blank"
                   rel="noopener"
-                  className="hover:text-black hover-active:text-gold"
+                  className="hover:text-gold hover-active:text-tan"
                 >
                   Able Baker Brewing
                   <span className="visually-hidden"> (opens in a new tab)</span>

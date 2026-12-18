@@ -3,7 +3,7 @@ export default function Faq() {
     <>
       <section
         id="faq"
-        className="my-120 first:mt-0 last:mb-0 md:my-200 relative"
+        className="band-faq relative"
         aria-labelledby="faq-title"
         data-section=""
       >

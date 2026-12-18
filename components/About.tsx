@@ -62,17 +62,12 @@ export default function About() {
                 data-loaded=""
               />
             </figure>
-            <img
-              src="/Majestic Crown Gold Emblem.png"
-              alt="Majestic Restaurant"
-              style={{ width: "60px", height: "auto" }}
-            />
           </div>
           <div
             className="transition-none md:relative md:pt-230"
             data-reveal-part="content-container"
           >
-            <div className="mt-30 bg-black md:mt-0 md:ml-auto md:mr-80 md:pl-110 md:pt-110 md:w-550">
+            <div className="about-card mt-30 bg-black md:mt-0 md:ml-auto md:mr-80 md:pl-110 md:pt-110 md:w-550">
               <h2
                 id="about-title"
                 className="about-title transition-none uppercase text-gold relative text-44"

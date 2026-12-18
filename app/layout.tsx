@@ -10,6 +10,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className="js no-intro" suppressHydrationWarning>
       <head>
+        <meta name="theme-color" content="#140600" />
         <link rel="stylesheet" href="/_astro/Base.CzLYMnPL.css" />
         <link rel="stylesheet" href="/_astro/index.BiuBtG9W.css" />
         <link rel="preload" href="/fonts/Bartender-BoldSerif.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
