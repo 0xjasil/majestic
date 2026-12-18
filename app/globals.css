@@ -1,0 +1,2 @@
+/* Force captured content to be visible (override JS reveal animations) */
+* { opacity: 1 !important; transform: none !important; }
