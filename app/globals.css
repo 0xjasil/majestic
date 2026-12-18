@@ -74,11 +74,32 @@
   transform: none !important;
 }
 
+/* Keep transform-based utilities working (e.g. FAQ plus/minus icons) */
+.rotate-90 {
+  transform: rotate(90deg) !important;
+}
+.group-state-open\/item\:rotate-0:is(:where(.group\/item)[data-state="open"] *) {
+  transform: rotate(0deg) !important;
+}
+
 html {
   background-color: var(--maj-royal-black) !important;
   color-scheme: dark;
   scroll-behavior: smooth;
   overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+.button,
+.btn-gold {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 body {
   overflow-x: hidden;
