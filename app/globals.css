@@ -78,6 +78,10 @@ html {
   background-color: var(--maj-royal-black) !important;
   color-scheme: dark;
   scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+body {
+  overflow-x: hidden;
 }
 
 /* Header nav lands with the section top just below the compact header */
