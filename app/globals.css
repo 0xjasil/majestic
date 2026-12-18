@@ -95,6 +95,14 @@ section[id] {
   scroll-margin-top: 0;
 }
 
+/* Make contact map full width on mobile */
+@media (max-width: 767px) {
+  [data-contact-map] {
+    width: 100vw !important;
+    margin-left: calc(50% - 50vw) !important;
+  }
+}
+
 body {
   background-color: var(--maj-deep-brown) !important;
   color: var(--maj-ivory);
