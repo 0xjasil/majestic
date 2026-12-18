@@ -69,6 +69,8 @@
 /* Force captured content to be visible (override JS reveal animations) */
 * {
   opacity: 1 !important;
+}
+*:not([data-nav-marker]) {
   transform: none !important;
 }
 
@@ -386,6 +388,10 @@ body {
 
 .menu-caption {
   color: var(--maj-warm-beige) !important;
+}
+
+.menu-swipe-hint {
+  text-align: right;
 }
 
 /* ---------- Feed tiles ---------- */

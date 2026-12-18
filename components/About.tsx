@@ -10,57 +10,11 @@ export default function About() {
       >
         <div className="page-container">
           <div className="relative -mx-30 md:absolute md:mx-0">
-            <figure
-              className="transition-none relative overflow-hidden proportional-280/320 md:proportional-700/935 md:w-935"
-              data-reveal-part="large-image"
-            >
-              <img
-                src="https://cdn.sanity.io/images/mao4npwn/production/56ed6e0189b0beabf069f5fbc34180dcdbeb8800-1495x1120.jpg?w=800&fit=max&auto=format"
-                srcSet="https://cdn.sanity.io/images/mao4npwn/production/56ed6e0189b0beabf069f5fbc34180dcdbeb8800-1495x1120.jpg?w=240&fit=max&auto=format 240w, https://cdn.sanity.io/images/mao4npwn/production/56ed6e0189b0beabf069f5fbc34180dcdbeb8800-1495x1120.jpg?w=320&fit=max&auto=format 320w, https://cdn.sanity.io/images/mao4npwn/production/56ed6e0189b0beabf069f5fbc34180dcdbeb8800-1495x1120.jpg?w=480&fit=max&auto=format 480w, https://cdn.sanity.io/images/mao4npwn/production/56ed6e0189b0beabf069f5fbc34180dcdbeb8800-1495x1120.jpg?w=640&fit=max&auto=format 640w, https://cdn.sanity.io/images/mao4npwn/production/56ed6e0189b0beabf069f5fbc34180dcdbeb8800-1495x1120.jpg?w=800&fit=max&auto=format 800w, https://cdn.sanity.io/images/mao4npwn/production/56ed6e0189b0beabf069f5fbc34180dcdbeb8800-1495x1120.jpg?w=960&fit=max&auto=format 960w, https://cdn.sanity.io/images/mao4npwn/production/56ed6e0189b0beabf069f5fbc34180dcdbeb8800-1495x1120.jpg?w=1200&fit=max&auto=format 1200w, https://cdn.sanity.io/images/mao4npwn/production/56ed6e0189b0beabf069f5fbc34180dcdbeb8800-1495x1120.jpg?w=1495&fit=max&auto=format 1495w"
-                sizes="(min-width: 56.25em) 58.4375vw, 100vw"
-                width="1495"
-                height="1120"
-                alt="Shared plates from above: loaded nachos, chips with elote, glazed wings, tacos, a topped hot dog and crispy cauliflower"
-                loading="lazy"
-                decoding="async"
-                className="transition-opacity duration-slow fade-pending:opacity-0 fade-pending:transition-none absolute inset-0 w-full h-full object-cover"
-                data-image=""
-                data-fade-in=""
-                data-parallax="-0.5"
-                style={{
-                  translate: "none",
-                  rotate: "none",
-                  scale: "none",
-                  transform: "translate(0px, 0px)",
-                }}
-                data-loaded=""
-              />
+            <figure className="transition-none relative overflow-hidden proportional-280/320 md:proportional-700/935 md:w-935 bg-grey-dark-2" aria-hidden="true">
+              <img src="/images/about-interior.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover" />
             </figure>
-            <figure
-              className="transition-none absolute overflow-hidden proportional-215/160 left-40 top-150 w-185 md:proportional-555/415 md:left-245 md:top-420 md:w-415"
-              data-reveal-part="small-image"
-              data-parallax="1"
-              style={{
-                translate: "none",
-                rotate: "none",
-                scale: "none",
-                transform: "translate(0px, 0px)",
-              }}
-            >
-              <img
-                src="https://cdn.sanity.io/images/mao4npwn/production/9e1118ad4b7f4b5f7a146946a19145ec3db085b9-665x890.jpg?w=665&fit=max&auto=format"
-                srcSet="https://cdn.sanity.io/images/mao4npwn/production/9e1118ad4b7f4b5f7a146946a19145ec3db085b9-665x890.jpg?w=240&fit=max&auto=format 240w, https://cdn.sanity.io/images/mao4npwn/production/9e1118ad4b7f4b5f7a146946a19145ec3db085b9-665x890.jpg?w=320&fit=max&auto=format 320w, https://cdn.sanity.io/images/mao4npwn/production/9e1118ad4b7f4b5f7a146946a19145ec3db085b9-665x890.jpg?w=480&fit=max&auto=format 480w, https://cdn.sanity.io/images/mao4npwn/production/9e1118ad4b7f4b5f7a146946a19145ec3db085b9-665x890.jpg?w=640&fit=max&auto=format 640w, https://cdn.sanity.io/images/mao4npwn/production/9e1118ad4b7f4b5f7a146946a19145ec3db085b9-665x890.jpg?w=665&fit=max&auto=format 665w"
-                sizes="(min-width: 56.25em) 25.9375vw, 49.3333vw"
-                width="665"
-                height="890"
-                alt="Two paper boats of glazed chicken wings with green onion and a side of ranch"
-                loading="lazy"
-                decoding="async"
-                className="transition-opacity duration-slow fade-pending:opacity-0 fade-pending:transition-none absolute inset-0 w-full h-full object-cover"
-                data-image=""
-                data-fade-in=""
-                data-loaded=""
-              />
+            <figure className="transition-none absolute overflow-hidden proportional-215/160 left-40 top-150 w-185 md:proportional-555/415 md:left-245 md:top-420 md:w-415 bg-grey-dark-2" aria-hidden="true">
+              <img src="/images/about-grill.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover" />
             </figure>
           </div>
           <div
@@ -73,47 +27,34 @@ export default function About() {
                 className="about-title transition-none uppercase text-gold relative text-44"
                 data-reveal-part="headline"
               >
-                Who We Are
+                About Us
               </h2>
               <div
                 className="rich-text transition-none mt-30 md:mt-40"
                 data-reveal-part="content"
               >
                 <p>
-                  When we opened{" "}
-                  <a
-                    href="https://595craftandkitchen.com/"
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    <strong>595 Craft and Kitchen</strong>
-                    <span className="visually-hidden" data-new-tab-note="">
-                      {" "}
-                      (opens in a new tab)
-                    </span>
-                  </a>{" "}
-                  in June 2017, our vision was to create an unassuming watering
-                  hole for the locals. In a town with endless options for bars
-                  and lounges, we found it challenging to find a friendly bar
-                  with a solid craft beer list, good food, and
-                  non-gaming/non-smoking. We wanted to provide friends and
-                  neighbors alike with the original form of social networking; a
-                  fun easy going bar, and a cold pint. Our staunch belief in
-                  providing exceptional quality products with friendly service
-                  in a clean and welcoming setting has helped us earn the
-                  reputation among the locals as one of the best hidden gems in
-                  Las Vegas.
+                  <strong>Great Food. Great Moments. Always Majestic.</strong>
                 </p>
                 <p>
-                  <span className="text-tan">
-                    <strong>Majestic Restaurant</strong>
-                  </span>{" "}
-                  is the culmination of giving our best to the community by
-                  providing great food, service, and atmosphere. Tucked inside
-                  one of the premier breweries in Nevada, this collaboration
-                  project allows us another opportunity to create a memorable
-                  setting for you to catch up with friends and make new ones
-                  over tasty bites and a refreshing beer.
+                  At Majestic Restaurant, we bring together the rich, authentic
+                  flavours of Arabic and Kerala cuisine for a memorable dining
+                  experience. Every dish is prepared with care, authentic flavours
+                  and a passion for good food.
+                </p>
+                <p>
+                  <strong>Come hungry. Leave happy. Make every moment Majestic.</strong>
+                </p>
+                <h3 className="text-gold mt-30">Visit Us</h3>
+                <p>
+                  Valanchery – Vettichira, Kerala
+                  <br />
+                  +91 99469 71515
+                  <br />
+                  +91 99467 16716
+                </p>
+                <p>
+                  <strong>Majestic Restaurant – Great Food. Great Moments. Always Majestic.</strong>
                 </p>
               </div>
             </div>

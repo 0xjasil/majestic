@@ -220,96 +220,11 @@ export default function Hero() {
             Good Times With Great Friends
           </div>
         </div>
-        <div
-          className="transition-none relative overflow-hidden proportional-285/190 w-222 md:proportional-770/585 md:ml-240 md:w-585"
-          data-hero-image="primary"
-          style={{
-            translate: "none",
-            rotate: "none",
-            scale: "none",
-            transform: "translate(0%, 0%)",
-            opacity: "1",
-          }}
-        >
-          <figure
-            className="absolute inset-0 w-full h-full overflow-hidden"
-            data-hero-figure=""
-            data-parallax="-0.5"
-            data-parallax-from="top"
-            style={{
-              translate: "none",
-              rotate: "none",
-              scale: "none",
-              transform: "translate(100%, 0%)",
-            }}
-          >
-            <img
-              src="https://cdn.sanity.io/images/mao4npwn/production/1c6255167ec78d2d67f49edb7cfd3814f13ef2e5-910x1200.jpg?w=800&fit=max&auto=format"
-              srcSet="https://cdn.sanity.io/images/mao4npwn/production/1c6255167ec78d2d67f49edb7cfd3814f13ef2e5-910x1200.jpg?w=240&fit=max&auto=format 240w, https://cdn.sanity.io/images/mao4npwn/production/1c6255167ec78d2d67f49edb7cfd3814f13ef2e5-910x1200.jpg?w=320&fit=max&auto=format 320w, https://cdn.sanity.io/images/mao4npwn/production/1c6255167ec78d2d67f49edb7cfd3814f13ef2e5-910x1200.jpg?w=480&fit=max&auto=format 480w, https://cdn.sanity.io/images/mao4npwn/production/1c6255167ec78d2d67f49edb7cfd3814f13ef2e5-910x1200.jpg?w=640&fit=max&auto=format 640w, https://cdn.sanity.io/images/mao4npwn/production/1c6255167ec78d2d67f49edb7cfd3814f13ef2e5-910x1200.jpg?w=800&fit=max&auto=format 800w, https://cdn.sanity.io/images/mao4npwn/production/1c6255167ec78d2d67f49edb7cfd3814f13ef2e5-910x1200.jpg?w=910&fit=max&auto=format 910w"
-              sizes="(min-width: 56.25em) 36.5625vw, 59.2vw"
-              width="910"
-              height="1200"
-              alt="Crispy fried chicken sandwich with lettuce and tomato on a toasted brioche bun, held with a bamboo pick"
-              loading="eager"
-              fetchPriority="high"
-              decoding="async"
-              className="transition-opacity duration-slow fade-pending:opacity-0 fade-pending:transition-none absolute inset-0 w-full h-full object-cover"
-              data-image=""
-              data-fade-in=""
-              data-loaded=""
-              style={{
-                translate: "none",
-                rotate: "none",
-                scale: "none",
-                transform: "translate(-2.5%, 0%)",
-              }}
-            />
-          </figure>
+        <div className="transition-none relative overflow-hidden proportional-285/190 w-222 md:proportional-770/585 md:ml-240 md:w-585 bg-grey-dark-2" aria-hidden="true">
+          <img src="/images/hero-mandi.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover" />
         </div>
-        <div
-          className="transition-none relative overflow-hidden ml-auto proportional-170/210 mt-75 w-245 md:proportional-470/705 md:mr-120 md:-mt-50 md:w-705"
-          data-hero-image="secondary"
-          style={{
-            translate: "none",
-            rotate: "none",
-            scale: "none",
-            transform: "translate(0%, 0%)",
-            opacity: "1",
-          }}
-        >
-          <figure
-            className="absolute inset-0 w-full h-full overflow-hidden"
-            data-hero-figure=""
-            data-parallax="-0.5"
-            data-parallax-from="top"
-            style={{
-              translate: "none",
-              rotate: "none",
-              scale: "none",
-              transform: "translate(100%, 0%)",
-            }}
-          >
-            <img
-              src="https://cdn.sanity.io/images/mao4npwn/production/1e51ec50b3d6e185ca1465d76a55afa6c4abe453-1125x750.jpg?w=800&fit=max&auto=format"
-              srcSet="https://cdn.sanity.io/images/mao4npwn/production/1e51ec50b3d6e185ca1465d76a55afa6c4abe453-1125x750.jpg?w=240&fit=max&auto=format 240w, https://cdn.sanity.io/images/mao4npwn/production/1e51ec50b3d6e185ca1465d76a55afa6c4abe453-1125x750.jpg?w=320&fit=max&auto=format 320w, https://cdn.sanity.io/images/mao4npwn/production/1e51ec50b3d6e185ca1465d76a55afa6c4abe453-1125x750.jpg?w=480&fit=max&auto=format 480w, https://cdn.sanity.io/images/mao4npwn/production/1e51ec50b3d6e185ca1465d76a55afa6c4abe453-1125x750.jpg?w=640&fit=max&auto=format 640w, https://cdn.sanity.io/images/mao4npwn/production/1e51ec50b3d6e185ca1465d76a55afa6c4abe453-1125x750.jpg?w=800&fit=max&auto=format 800w, https://cdn.sanity.io/images/mao4npwn/production/1e51ec50b3d6e185ca1465d76a55afa6c4abe453-1125x750.jpg?w=960&fit=max&auto=format 960w, https://cdn.sanity.io/images/mao4npwn/production/1e51ec50b3d6e185ca1465d76a55afa6c4abe453-1125x750.jpg?w=1125&fit=max&auto=format 1125w"
-              sizes="(min-width: 56.25em) 44.0625vw, 65.3333vw"
-              width="1125"
-              height="750"
-              alt="Five bánh mì sandwiches on paper-lined metal trays, seen from above"
-              loading="lazy"
-              decoding="async"
-              className="transition-opacity duration-slow fade-pending:opacity-0 fade-pending:transition-none absolute inset-0 w-full h-full object-cover"
-              data-image=""
-              data-fade-in=""
-              style={{
-                translate: "none",
-                rotate: "none",
-                scale: "none",
-                transform: "translate(-2.5%, 0%)",
-              }}
-              data-loaded=""
-            />
-          </figure>
+        <div className="transition-none relative overflow-hidden ml-auto proportional-170/210 mt-75 w-245 md:proportional-470/705 md:mr-120 md:-mt-50 md:w-705 bg-grey-dark-2" aria-hidden="true">
+          <img src="/images/hero-biryani.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover" />
         </div>
         <div
           className="transition-none mt-40 px-30 md:mt-0 md:px-0 md:absolute md:left-910 md:top-490"

@@ -1,9 +1,4 @@
-'use client'
-import { useEffect, useState } from "react";
 export default function Contact() {
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
-  if (!mounted) return null;
   return (
     <>
       <section
@@ -29,13 +24,18 @@ export default function Contact() {
             >
               <div
                 id="contact-map"
-                className="proportional-260/320 md:proportional-530/895"
-                data-map=""
-                data-lat="10.8505"
-                data-lng="76.0156"
-                data-name="Majestic Restaurant"
-                data-venue="Majestic Restaurant"
-              ></div>
+                className="proportional-260/320 md:proportional-530/895 relative overflow-hidden"
+              >
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3917.4472970776433!2d76.0216954!3d10.9295452!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba7b56e4b6674f9%3A0x42f0d0258ed062d9!2sMajestic%20Restaurant!5e0!3m2!1sen!2sin!4v1797581225950!5m2!1sen!2sin"
+                  title="Majestic Restaurant location"
+                  loading="lazy"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                  className="absolute inset-0 h-full w-full"
+                  style={{ border: 0 }}
+                />
+              </div>
             </div>
             <div
               className="transition-none bg-grey-dark-2 -mx-30 p-30 md:mx-0 md:pt-60 md:pr-200 md:pb-60 md:pl-75 md:w-630"
@@ -252,31 +252,6 @@ export default function Contact() {
           <span className="bg-maroon rounded-circle md:block md:absolute md:left-0 md:blur-10 md:h-33 md:top-815 md:w-28"></span>
           <span className="bg-maroon rounded-circle md:block md:absolute ember-turn md:bottom-0 md:blur-16 md:h-15 md:right-40 md:w-38"></span>
         </div>
-        <template data-map-popup="">
-          <div className="bg-grey-dark-2 text-center">
-            <h3 className="uppercase text-gold leading-0.8">
-              Majestic Restaurant
-            </h3>
-            <div className="rich-text text-ivory mt-10 text-11 md:text-12 *:leading-1.3">
-              <p>
-                Vettichira, Kurumbathur
-                <br />
-                Keralam 676552
-                <br />
-                Located inside of{" "}
-                <a
-                  href="https://maps.google.com/?cid=2860167515254557272"
-                  target="_blank"
-                  rel="noopener"
-                  className="hover:text-gold hover-active:text-tan"
-                >
-                  Able Baker Brewing
-                  <span className="visually-hidden"> (opens in a new tab)</span>
-                </a>
-              </p>
-            </div>
-          </div>
-        </template>
       </section>
     </>
   )

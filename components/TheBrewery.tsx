@@ -9,55 +9,22 @@ export default function TheBrewery() {
       >
         <div className="page-container">
           <div className="relative -mx-30 md:mx-0" data-reveal="brewery-images">
-            <figure
-              className="transition-none relative mx-auto overflow-hidden proportional-200/280 w-330 md:proportional-635/890 md:w-890"
-              data-brewery-large-image=""
-              data-reveal-part="large-image"
-            >
+            <figure className="transition-none relative mx-auto overflow-hidden proportional-200/280 w-330 md:proportional-635/890 md:w-890 bg-grey-dark-2">
               <img
-                src="https://cdn.sanity.io/images/mao4npwn/production/cf5fe91e9e3f260036410eb82bcc0fd378c0534f-1425x1015.jpg?w=800&fit=max&auto=format"
-                srcSet="https://cdn.sanity.io/images/mao4npwn/production/cf5fe91e9e3f260036410eb82bcc0fd378c0534f-1425x1015.jpg?w=240&fit=max&auto=format 240w, https://cdn.sanity.io/images/mao4npwn/production/cf5fe91e9e3f260036410eb82bcc0fd378c0534f-1425x1015.jpg?w=320&fit=max&auto=format 320w, https://cdn.sanity.io/images/mao4npwn/production/cf5fe91e9e3f260036410eb82bcc0fd378c0534f-1425x1015.jpg?w=480&fit=max&auto=format 480w, https://cdn.sanity.io/images/mao4npwn/production/cf5fe91e9e3f260036410eb82bcc0fd378c0534f-1425x1015.jpg?w=640&fit=max&auto=format 640w, https://cdn.sanity.io/images/mao4npwn/production/cf5fe91e9e3f260036410eb82bcc0fd378c0534f-1425x1015.jpg?w=800&fit=max&auto=format 800w, https://cdn.sanity.io/images/mao4npwn/production/cf5fe91e9e3f260036410eb82bcc0fd378c0534f-1425x1015.jpg?w=960&fit=max&auto=format 960w, https://cdn.sanity.io/images/mao4npwn/production/cf5fe91e9e3f260036410eb82bcc0fd378c0534f-1425x1015.jpg?w=1200&fit=max&auto=format 1200w, https://cdn.sanity.io/images/mao4npwn/production/cf5fe91e9e3f260036410eb82bcc0fd378c0534f-1425x1015.jpg?w=1425&fit=max&auto=format 1425w"
-                sizes="(min-width: 56.25em) 55.625vw, 88vw"
-                width="1425"
-                height="1015"
-                alt="Row of stainless steel fermentation tanks along an orange floor inside the Able Baker brewery"
+                src="/images/unnamed (1).webp"
+                alt="Majestic Restaurant location"
                 loading="lazy"
                 decoding="async"
-                className="transition-opacity duration-slow fade-pending:opacity-0 fade-pending:transition-none absolute inset-0 w-full h-full object-cover"
-                data-image=""
-                data-fade-in=""
-                data-parallax="-0.5"
-                style={{
-                  translate: "none",
-                  rotate: "none",
-                  scale: "none",
-                  transform: "translate(0px, 0px)",
-                }}
+                className="absolute inset-0 w-full h-full object-cover"
               />
             </figure>
-            <figure
-              className="transition-none absolute overflow-hidden proportional-120/180 right-0 top-140 w-210 md:proportional-310/470 md:top-205 md:w-470"
-              data-reveal-part="small-image"
-              data-parallax="1"
-              style={{
-                translate: "none",
-                rotate: "none",
-                scale: "none",
-                transform: "translate(0px, 0px)",
-              }}
-            >
+            <figure className="transition-none absolute overflow-hidden proportional-120/180 right-0 top-140 w-210 md:proportional-310/470 md:top-205 md:w-470 bg-grey-dark-2">
               <img
-                src="https://cdn.sanity.io/images/mao4npwn/production/e39fac9b48d67237b89f5f1c021955d62a4ad372-750x495.jpg?w=750&fit=max&auto=format"
-                srcSet="https://cdn.sanity.io/images/mao4npwn/production/e39fac9b48d67237b89f5f1c021955d62a4ad372-750x495.jpg?w=240&fit=max&auto=format 240w, https://cdn.sanity.io/images/mao4npwn/production/e39fac9b48d67237b89f5f1c021955d62a4ad372-750x495.jpg?w=320&fit=max&auto=format 320w, https://cdn.sanity.io/images/mao4npwn/production/e39fac9b48d67237b89f5f1c021955d62a4ad372-750x495.jpg?w=480&fit=max&auto=format 480w, https://cdn.sanity.io/images/mao4npwn/production/e39fac9b48d67237b89f5f1c021955d62a4ad372-750x495.jpg?w=640&fit=max&auto=format 640w, https://cdn.sanity.io/images/mao4npwn/production/e39fac9b48d67237b89f5f1c021955d62a4ad372-750x495.jpg?w=750&fit=max&auto=format 750w"
-                sizes="(min-width: 56.25em) 29.375vw, 56vw"
-                width="750"
-                height="495"
-                alt="Able Baker Brewing Company storefront with its open front and railed patio"
+                src="/images/unnamed.webp"
+                alt="Majestic Restaurant location"
                 loading="lazy"
                 decoding="async"
-                className="transition-opacity duration-slow fade-pending:opacity-0 fade-pending:transition-none absolute inset-0 w-full h-full object-cover"
-                data-image=""
-                data-fade-in=""
+                className="absolute inset-0 w-full h-full object-cover"
               />
             </figure>
             <div

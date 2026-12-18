@@ -28,9 +28,6 @@ const MENU_CATEGORIES: MenuCategory[] = [
   {
     id: "happy-hour",
     label: "Happy Hour",
-    caption: (<>
-            <p>Available Mon–Thu, 3–6 pm. $6 each, dine-in only.</p>
-          </>),
     items: [
       {
         name: "Onion Rings",
@@ -509,16 +506,18 @@ export default function Menu() {
         <div>
           <div className="page-container md:flex" data-variant="medium">
             <div className="relative md:mr-70 md:w-705">
-              {/* Image placeholder: primary menu intro image */}
               <figure
                 className="relative ml-auto z-1 overflow-hidden proportional-240/185 -mr-10 w-215 md:proportional-605/470 md:mr-0 md:w-470 bg-grey-dark-2"
                 aria-hidden="true"
-              ></figure>
-              {/* Image placeholder: secondary menu intro image */}
+              >
+                <img src="/images/hero-mandi.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover" />
+              </figure>
               <figure
                 className="absolute left-0 z-2 overflow-hidden proportional-165/110 -ml-10 top-15 w-135 md:proportional-415/275 md:ml-0 md:top-40 md:w-275 bg-grey-dark-2"
                 aria-hidden="true"
-              ></figure>
+              >
+                <img src="/images/hero-biryani.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover" />
+              </figure>
               <div
                 className="menu-shape absolute origin-left proportional-1/1 left-60 -top-25 w-140 md:left-160 md:-top-60 md:w-310"
                 aria-hidden="true"
@@ -602,9 +601,7 @@ export default function Menu() {
                     );
                   })}
                 </div>
-                <p className="px-30 md:hidden">
-                  Swipe right/left to see additional menu categories.
-                </p>
+                <p className="menu-swipe-hint px-30 md:hidden">Swipe</p>
               </div>
               <div className="mt-50 md:mt-0 flex-1 relative">
                 {MENU_CATEGORIES.map((category) => {
